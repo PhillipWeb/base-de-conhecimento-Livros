@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Base de Conhecimento de Livros | ImersãoDev</title>
+</head>
+<body>
+    <header>
+        <button id="menu-toggle" class="menu-toggle">
+            <div class="hamburger"></div>
+        </button>
+        <nav id="menu-nav" class="menu-nav">
+            <ul>
+                <li><a href="#genero-container">Gêneros</a></li>
+                <li><a href="#acervo">Acervo</a></li>
+                <li><a href="#rodape">Contato</a></li>
+            </ul>
+        </nav>
+        <h1>Estante dos Livros</h1>
+        <div class="pesquisa">
+            <input type="text" id="campo-busca" placeholder="Digite o título ou autor do livro">
+            <button id="botao-busca">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path></svg>
+                Buscar
+            </button>
+        </div>
+    </header>
+
+    <section class="genero-selection">
+        <h2>Escolha um Gênero para Explorar</h2>
+        <div class="genero-container" id="genero-container">
+            <!-- Cards de Gênero serão colocados aqui -->
+        </div>
+    </section>
+
+    <main id="acervo">
+        <h2 class="acervo-titulo" >Acervo</h2>
+        <section class="card-container">
+           <!-- Os Livros aparecerão aqui -->
+        </section>
+    </main>
+
+
+    <footer class="rodape" id="rodape">
+        <ul class="rodape-links">
+            <li>
+                <a href="https://github.com/PhillipWeb" target="_blank">Github</a>
+            </li>
+
+            <li>
+                <a href="www.linkedin.com/in/phillip-da-silva-marcelino-bonfim" target="_blank">Linkedin</a>
+            </li>
+
+            <li>
+                <a href="https://www.instagram.com/heyphillip_?igsh=MWg4Z3kxMjNqMGVpZA==" target="_blank">Instagram</a>
+            </li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
